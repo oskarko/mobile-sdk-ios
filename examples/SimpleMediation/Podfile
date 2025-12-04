@@ -7,7 +7,7 @@ platform :ios, '10.0'
 
 
 target 'SimpleMediation' do
-  pod 'Google-Mobile-Ads-SDK', '~> 9.4.0'
+  pod 'Google-Mobile-Ads-SDK', '~> 12.9.0'
   pod 'Smart-Display-SDK', '~> 7.17.1'
 
 
